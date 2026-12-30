@@ -1,0 +1,36 @@
+{
+  "_note": "席位配置示例：每席 = OpenAI 兼容端点 + 模型 + 一个环境变量里的 key。允许混厂商（不同席可换 base_url / model / key_env）。复制成 seats.json 再改；seats.json 不进仓，key 只放环境变量。",
+  "seats": [
+    {
+      "name": "robustness",
+      "display": "健壮性席",
+      "base_url": "https://your-provider.example/v1",
+      "model": "your-model-a",
+      "key_env": "COURT_API_KEY",
+      "temperature": 0.2,
+      "concurrency": 5,
+      "timeout": 300
+    },
+    {
+      "name": "security",
+      "display": "安全席",
+      "base_url": "https://your-provider.example/v1",
+      "model": "your-model-b",
+      "key_env": "COURT_API_KEY",
+      "temperature": 0.1,
+      "evidence": true,
+      "concurrency": 5,
+      "timeout": 300
+    },
+    {
+      "name": "simplicity",
+      "display": "简洁席",
+      "base_url": "https://your-provider.example/v1",
+      "model": "your-model-c",
+      "key_env": "COURT_API_KEY",
+      "temperature": 0.3,
+      "concurrency": 3,
+      "timeout": 300
+    }
+  ]
+}
