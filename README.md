@@ -1,5 +1,7 @@
 # AuditX Court
 
+![test](https://github.com/Comet815/auditx-court/actions/workflows/ci.yml/badge.svg)
+
 **代码审查的「小额法庭」：仓库进去，判决书出来。**
 
 不是又一个扫描器。法庭不自己找漏洞——它开三席，让三个模型对着同一份切好的代码各自出指控，
